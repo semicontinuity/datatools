@@ -1,3 +1,9 @@
+"""
+CLI for querying Telegram through the API.
+
+Provides click commands for channels, dialogs, groups, topics, entities,
+users (me), channel participants, and messages.
+"""
 import click
 
 from datatools.tg.api.cli.channel import channel

@@ -1,3 +1,10 @@
+"""
+Threaded TUI tree grid widget.
+
+Renders and navigates a TreeDocument in a scrollable terminal grid with
+hierarchical expand/collapse, horizontal scrolling, inline editing hooks,
+footer support, resize handling, and asynchronous keyboard/mouse input.
+"""
 import os
 import select
 import sys

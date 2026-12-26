@@ -1,3 +1,9 @@
+"""
+Fetches data using the driver specified in the VARIABLES environment variable.
+
+Reads query JSON from STDIN, parses VARIABLES JSON from the environment,
+and dispatches to the PostgreSQL fetcher (DRIVER=pg), printing result JSON.
+"""
 import os
 import sys
 from json import JSONDecodeError, loads

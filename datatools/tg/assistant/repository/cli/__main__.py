@@ -1,3 +1,9 @@
+"""
+CLI for the Telegram assistant's file-based message repository.
+
+Provides click commands for storing external channel messages and printing
+raw channel or topic messages from the local cache.
+"""
 import click
 
 from datatools.tg.assistant.repository.cli.channel_ext_message_put import channel_ext_message_put

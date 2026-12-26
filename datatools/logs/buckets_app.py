@@ -1,4 +1,9 @@
-# perhaps, obsolete
+"""
+CLI for experimenting with token-based log line bucketing (possibly obsolete).
+
+Reads lines from STDIN and, depending on the argument (initial_buckets,
+clusters, clusters2), prints computed token buckets or clusters as JSON.
+"""
 
 import json
 import sys

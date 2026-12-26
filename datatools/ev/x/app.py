@@ -1,4 +1,11 @@
 #!/usr/bin/python3
+"""
+Entity viewer launcher that resolves an entity across mounted realms.
+
+Reads the environment profile from E, infers configured PostgreSQL and
+ClickHouse realm mounts for it, resolves the resource path in __RESOURCE,
+and runs the interactive entity browsing app on the resolved entity.
+"""
 import json
 import os
 import subprocess

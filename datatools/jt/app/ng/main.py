@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+New-generation interactive table viewer for JSON data (app id 'jtng').
+
+Displays JSON records in a TUI grid with automatically enriched metadata and
+presentation, supports drilling into nested tables/cells, and exports selected
+rows, cells, or full tables as JSON, HTML, or Markdown.
+"""
 import json
 
 from datatools.json.util import to_jsonisable

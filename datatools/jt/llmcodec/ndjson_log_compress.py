@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Compresses NDJSON log records from STDIN into a compact column-based format.
+
+Parses NDJSON records, tokenizes repeated values per column, and emits a
+<LEGEND>/<COLUMNS> representation suitable for decompression with
+ndjson_log_decompress. Use --column-legends for per-column legends.
+"""
 
 import argparse
 import sys

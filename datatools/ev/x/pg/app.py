@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Launches the entity browser for a PostgreSQL-backed realm.
+
+Creates a PgDataSource from environment variables, builds a RealmPg with
+optional entity links from LINKS, and runs the interactive app on an initial
+entity reference derived from the same environment.
+"""
 import json
 import os
 from typing import Dict

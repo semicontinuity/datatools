@@ -1,3 +1,10 @@
+"""
+Renders a Graphviz diagram of entity relations found in the current directory.
+
+Scans entity folders under PWD for .entity_ids and .referred_entity_ids
+metadata and emits a DOT graph (or SVG when the SVG environment variable is
+set). RANKDIR sets the graph rank direction.
+"""
 import json
 import os
 import sys

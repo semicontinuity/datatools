@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Example jt2h HTML log viewer with custom column renderers.
+
+Reads ATS channel log JSON lines from STDIN and prints an HTML page with
+formatted timestamps, colored level/requestID/method fields, channel
+lifecycle info, and event/msg columns.
+"""
 from datetime import datetime
 
 from datatools.jt2h.app import page_node, data

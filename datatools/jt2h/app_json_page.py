@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+"""
+Renders JSON from STDIN to an HTML page using a YAML-like collapsible view.
+
+Also provides page_node and md_node helpers used by other datatools HTML
+tools, including page CSS and Markdown-compatible article rendering.
+"""
 import json
 import sys
 

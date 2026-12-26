@@ -1,3 +1,9 @@
+"""
+CLI for the Telegram assistant's database.
+
+Provides click commands for channels, messages, users, schema
+initialization (init), and connection/table status (status).
+"""
 import click
 import logging
 

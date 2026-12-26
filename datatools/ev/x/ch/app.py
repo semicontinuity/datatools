@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Launches the entity browser for a ClickHouse table.
+
+Reads connection settings from environment variables (YC_CH_* or LOCAL_PORT),
+the table name from TABLE, and optional entity links from LINKS, then runs
+the interactive app on rows selected from that table.
+"""
 import json
 import os
 import sys

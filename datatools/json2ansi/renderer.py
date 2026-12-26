@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Renders JSON from STDIN as ANSI-colored text on STDOUT.
+
+Reads the whole JSON document by default; with -s processes a stream of
+JSON lines and preserves X-Title headers. When the DESCRIPTOR environment
+variable is set, outputs the JSON object descriptor instead.
+"""
 import json
 import os
 import sys

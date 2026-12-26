@@ -1,3 +1,12 @@
+"""
+Annotates JSON-lines records from STDIN by clustering similar field values.
+
+Usage: records_classifier.py annotate_lines <classify_field> <result_field> [<group_by_field>]
+
+Adds <result_field> to every record with a category id (a hash by default,
+or the wildcard pattern string when PATTERNS=1), optionally classifying
+within groups defined by <group_by_field>. Outputs the annotated records.
+"""
 import json
 import os
 import re

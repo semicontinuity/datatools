@@ -1,3 +1,9 @@
+"""
+Paints a terminal heatmap of 2D points as Sixel graphics.
+
+Reads a JSON array of [x, y] points from STDIN.
+Arguments: <width> <height> <x-left> <y-left> <x-right> <y-right>.
+"""
 import json
 import os
 import sys

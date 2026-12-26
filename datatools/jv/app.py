@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Interactive terminal tree viewer for JSON read from STDIN.
+
+Shows the JSON document in a tree grid; Enter prints the selected value as
+JSON, Alt+Enter prints its JSON path, and F3/F4 print the selected value.
+With -p it renders the tree non-interactively.
+"""
 
 import json
 import sys

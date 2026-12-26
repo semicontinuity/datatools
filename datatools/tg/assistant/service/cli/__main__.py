@@ -1,3 +1,9 @@
+"""
+CLI for the Telegram assistant service.
+
+Provides click commands for producing raw and LLM-classified topic
+discussions from cached Telegram data.
+"""
 import click
 
 from datatools.tg.assistant.service.cli.topic_discussions_classified import topic_discussions_classified

@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+"""
+Interactive ANSI terminal viewer for a JSON document read from STDIN.
+
+Renders the JSON as a colored, collapsible tree using the JSON2ANSI toolkit.
+The -q flag just paints the JSON once to the screen without interactive UI.
+"""
 
 import json
 import sys

@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+"""
+Interactive viewer for hierarchical expenses files.
+
+Takes a file or a folder of expense *.txt files, builds an expenses tree,
+and displays it in an interactive TUI tree grid.
+"""
 
 import os
 import sys

@@ -1,3 +1,10 @@
+"""
+Text compressor using BPE token substitution and macro templating.
+
+Operates on tokenized text with a TokenRegistry to find repeated tokens
+and n-grams, replace them with compact tokens/macros, and deduplicate
+repeated lines; used by the NDJSON log compression tools.
+"""
 import re
 from collections import defaultdict
 

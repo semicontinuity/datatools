@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+# Interactive TUI dialog to fill in parameter values.
+#
 # Arguments: list of parameters to fill
 # Or, if empty - load json from STDIN (format: {"k":"v",...})
 #

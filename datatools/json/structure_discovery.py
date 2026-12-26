@@ -1,3 +1,11 @@
+"""
+JSON structure discovery: infers a descriptor of the shape of JSON data.
+
+Provides descriptor types and the Discovery class used by other datatools
+tools to analyze JSON values. When run as a script, reads JSON from STDIN
+and writes its object descriptor as JSON to STDOUT.
+"""
+
 from dataclasses import dataclass
 from typing import Optional, List, Dict, Tuple, Hashable
 

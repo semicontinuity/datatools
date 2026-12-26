@@ -1,3 +1,11 @@
+"""
+Annotates tiered transaction/event data for interactive inspection.
+
+Reads either aggregated JSON from STDIN or a TSV resource, computes
+message-kind milestones, transition chains, nestedness, and break features
+(the message-kind field is set via MSG_KIND_COLUMN), and saves the annotated
+dataset with additional schema columns.
+"""
 import json
 import sys
 import typing

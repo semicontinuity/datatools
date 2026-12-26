@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
+"""
+Converts a JSON document from STDIN to HTML (or another representation) on STDOUT.
 
-# Long lists are collapsed by default, set env variable V=1 to suppress.
+By default renders an HTML page; flags select YAML-like HTML page (-y),
+Markdown (-m), object descriptor (-d), path counts (-c), or new descriptor
+(-D). Use -t <title> to set the page title.
+Long lists are collapsed by default; set env variable V=1 to suppress.
+"""
 
 import json
 import os

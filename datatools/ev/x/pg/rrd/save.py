@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Saves query results and metadata for a PostgreSQL entity to the current directory.
+
+Infers the query from environment variables, executes it via PgDataSource,
+and writes the entity part files (query, JSONL rows, and result set metadata)
+into PWD using write_entity_parts_s.
+"""
 import json
 import os
 import sys

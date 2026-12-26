@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Interactive Telegram assistant TUI.
+
+Connects via Telethon using the TELETHON_SESSION_SLUG session, loads the
+last 7 days of discussions into the local cache, and displays them in a tree
+grid with background summarization/weaving status in the footer.
+"""
 import asyncio
 import logging
 import os

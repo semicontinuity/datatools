@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+Interactive filesystem tree browser.
+
+Shows the directory tree under the given root (default '.') in a TUI grid,
+optionally refreshing it periodically with -w, and prints the selected path
+on exit.
+"""
 
 import sys
 from threading import Thread, Event

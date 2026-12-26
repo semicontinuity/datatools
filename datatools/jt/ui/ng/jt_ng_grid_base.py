@@ -1,3 +1,10 @@
+"""
+Base TUI grid widget for the new-generation JSON table viewer (jtng).
+
+Renders multi-column JSON records with per-column renderers, footer headers,
+cursor and focus handling, horizontal scrolling, column toggling, and
+incremental typed search across cells.
+"""
 from typing import Optional, Dict, List
 
 from picotui.defs import KEY_RIGHT, KEY_LEFT, KEY_HOME, KEY_END

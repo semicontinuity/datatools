@@ -1,3 +1,9 @@
+"""
+Interactive TUI tree-table demo app (app id 'jtt').
+
+Displays a sample expenses tree in a tree grid using the expenses viewer
+model, document, and grid components.
+"""
 import json
 import sys
 
