@@ -1,3 +1,4 @@
+"""Test helper that writes to a pipe and prints detected peer PIDs and env vars."""
 import os
 import sys
 

@@ -1,3 +1,10 @@
+"""
+In-memory 2D terminal character buffer with styled cell attributes.
+
+Stores UTF-16 characters alongside foreground/background attributes and color,
+provides a writer for drawing text and attribute boxes, and serializes rows to
+ANSI escape sequences for terminal output.
+"""
 from typing import Optional, List, Union
 
 from datatools.tui.buffer.abstract_buffer_writer import AbstractBufferWriter

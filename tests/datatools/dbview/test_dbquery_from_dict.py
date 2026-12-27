@@ -1,3 +1,7 @@
+"""
+Tests constructing DbQuery objects from dictionaries, including filters and
+selectors.
+"""
 from datatools.dbview.x.util.db_query import DbQuery, DbQueryFilterClause
 from datatools.util.dataclasses import dataclass_from_dict
 

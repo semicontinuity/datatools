@@ -1,3 +1,4 @@
+"""Tests timestamp format inference and parsing in datatools.util.time_util."""
 from datatools.util.time_util import infer_timestamp_format, parse_timestamp
 
 

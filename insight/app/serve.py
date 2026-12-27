@@ -1,3 +1,10 @@
+"""
+HTTP server for the Insight dataset viewer.
+
+Serves static web assets, exposes dataset schema on OPTIONS, returns TSV data
+as JSON records, and prints the viewer URL; invoked with the dataset root
+folder path.
+"""
 import json
 import os
 import sys

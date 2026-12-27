@@ -1,3 +1,10 @@
+"""
+ANSI rendering toolkit that turns JSON values into terminal UI blocks.
+
+Uses JSON structure discovery to choose table, object, list, or primitive
+nodes, computes per-column and cross-column colors, and assembles page and
+header layouts for the JSON-to-ANSI viewer.
+"""
 from typing import Dict, Hashable, List, Callable, Any
 
 from datatools.json.coloring import ColumnAttrs

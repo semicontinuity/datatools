@@ -1,3 +1,10 @@
+"""
+Shared application harness for interactive JT JSON table viewers.
+
+Loads JSON input and optional metadata, presentation, and state, enriches
+them automatically, runs the TUI grid loop with resize/redraw handling,
+supports print/watch modes, and routes navigation between applets.
+"""
 import json
 import os
 import signal

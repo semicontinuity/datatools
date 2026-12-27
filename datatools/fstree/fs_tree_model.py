@@ -1,3 +1,10 @@
+"""
+Filesystem tree model for the TUI directory browser.
+
+Builds a hierarchical FsFolder/FsTreeNode tree from the filesystem, exposes
+extended-attribute metadata (description, hidden, collapsed, deleted), and
+renders names and tree guides with permission-based styles.
+"""
 import os
 from pathlib import Path
 from stat import S_IXOTH, S_IROTH, S_IRWXG, S_IWOTH, S_ISUID, S_ISGID, S_ISVTX

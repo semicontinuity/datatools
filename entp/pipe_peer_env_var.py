@@ -1,3 +1,10 @@
+"""
+Reads environment variables from processes connected via a pipe.
+
+Inspects /proc and lsof to find pipe peer processes in the current process
+group and returns requested environment variable values. As a script, looks up
+a variable in peers of the given file descriptor.
+"""
 import os
 import subprocess
 import sys

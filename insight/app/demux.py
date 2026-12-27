@@ -1,3 +1,10 @@
+"""
+Splits JSON-lines input into per-group files by key columns.
+
+Reads records from STDIN, groups them by the columns given on the command
+line, writes group metadata to a top-level JSON-lines file, and saves each
+group's records under a generated group folder.
+"""
 import os
 import sys
 import json

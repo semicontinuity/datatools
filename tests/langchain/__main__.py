@@ -1,3 +1,7 @@
+"""
+Test CLI mirroring the Telegram assistant service commands for topic
+discussions.
+"""
 import click
 
 from datatools.tg.assistant.service.cli.topic_discussions_classified import topic_discussions_classified

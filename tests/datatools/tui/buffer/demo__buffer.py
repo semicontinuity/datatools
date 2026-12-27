@@ -1,3 +1,9 @@
+"""
+Demos of the terminal Buffer and BufferWriter rendering features.
+
+Exercises regular/bold/italic text, default and emphasized colors, custom RGB
+color boxes, and tab handling, printing each rendered buffer to stdout.
+"""
 from datatools.tui.buffer.buffer import Buffer
 from datatools.tui.buffer.abstract_buffer_writer import AbstractBufferWriter
 
